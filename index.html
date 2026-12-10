@@ -581,7 +581,8 @@
             outline-offset: 4px;
         }
 
-        .game-card:hover .card-art canvas {
+        .game-card:hover .card-art canvas,
+        .game-card:hover .card-art .card-shot {
             transform: scale(1.08);
         }
 
@@ -612,6 +613,15 @@
             position: absolute;
             top: 0; left: 0;
             width: 100%; height: 100%;
+            transition: transform 0.6s ease;
+        }
+
+        /* Real in-game screenshot in place of the drawn canvas art */
+        .card-art .card-shot {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            object-fit: cover;
             transition: transform 0.6s ease;
         }
 
@@ -3144,8 +3154,7 @@
         <div class="glow-border"></div>
         <div class="card-content">
             <div class="card-art">
-                <canvas id="canvas-stuffytown"></canvas>
-                <div class="game-icon">&#x1F9F8;</div>
+                <img class="card-shot" src="images/shots/stuffytown.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
             </div>
             <div class="card-info">
                 <div class="card-genre">Tower Defense / Plush</div>
@@ -3172,8 +3181,7 @@
         <div class="glow-border"></div>
         <div class="card-content">
             <div class="card-art">
-                <canvas id="canvas-squiggles"></canvas>
-                <div class="game-icon">&#x270F;&#xFE0F;</div>
+                <img class="card-shot" src="images/shots/squiggles.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
             </div>
             <div class="card-info">
                 <div class="card-genre">Doodle Defense / Draw to Play</div>
@@ -3200,8 +3208,7 @@
         <div class="glow-border"></div>
         <div class="card-content">
             <div class="card-art">
-                <canvas id="canvas-wick"></canvas>
-                <div class="game-icon">&#x1F56F;&#xFE0F;</div>
+                <img class="card-shot" src="images/shots/wick.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
             </div>
             <div class="card-info">
                 <div class="card-genre">Puzzle Platformer / Game Jam</div>
@@ -3313,8 +3320,7 @@
         <div class="glow-border"></div>
         <div class="card-content">
             <div class="card-art">
-                <canvas id="canvas-dash"></canvas>
-                <div class="game-icon">&#x1F3C3;</div>
+                <img class="card-shot" src="images/shots/dash.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
             </div>
             <div class="card-info">
                 <div class="card-genre">Endless Runner / 3D</div>
@@ -3369,8 +3375,7 @@
         <div class="glow-border"></div>
         <div class="card-content">
             <div class="card-art">
-                <canvas id="canvas-alien"></canvas>
-                <div class="game-icon">&#x26CF;&#xFE0F;</div>
+                <img class="card-shot" src="images/shots/alien.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
             </div>
             <div class="card-info">
                 <div class="card-genre">Arcade Mining / Survival-Descent</div>
@@ -3425,8 +3430,7 @@
         <div class="glow-border"></div>
         <div class="card-content">
             <div class="card-art">
-                <canvas id="canvas-dadtax"></canvas>
-                <div class="game-icon">&#x1F355;</div>
+                <img class="card-shot" src="images/shots/dadtax.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
             </div>
             <div class="card-info">
                 <div class="card-genre">Local Multiplayer / Party</div>
@@ -3565,8 +3569,7 @@
         <div class="glow-border"></div>
         <div class="card-content">
             <div class="card-art">
-                <canvas id="canvas-stuffy"></canvas>
-                <div class="game-icon">&#x1F9F8;</div>
+                <img class="card-shot" src="images/shots/stuffy.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
             </div>
             <div class="card-info">
                 <div class="card-genre">Birthday Adventure / Platformer</div>
@@ -3593,8 +3596,7 @@
         <div class="glow-border"></div>
         <div class="card-content">
             <div class="card-art">
-                <canvas id="canvas-textgame"></canvas>
-                <div class="game-icon">&#x1F56F;</div>
+                <img class="card-shot" src="images/shots/textgame.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
             </div>
             <div class="card-info">
                 <div class="card-genre">Gothic Parser Adventure</div>
@@ -3677,8 +3679,7 @@
         <div class="glow-border"></div>
         <div class="card-content">
             <div class="card-art">
-                <canvas id="canvas-typing"></canvas>
-                <div class="game-icon">&#x2328;</div>
+                <img class="card-shot" src="images/shots/typing.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
             </div>
             <div class="card-info">
                 <div class="card-genre">Typing Tutor / Skill</div>
@@ -3733,8 +3734,7 @@
         <div class="glow-border"></div>
         <div class="card-content">
             <div class="card-art">
-                <canvas id="canvas-ant"></canvas>
-                <div class="game-icon">&#x1F41C;</div>
+                <img class="card-shot" src="images/shots/ant.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
             </div>
             <div class="card-info">
                 <div class="card-genre">Bug Defense / Arcade</div>
